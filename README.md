@@ -1,7 +1,5 @@
 # ViT ve Swin Transformer ile Fashion-MNIST Sınıflandırması
 
-Bu proje, Fashion-MNIST veri setindeki kıyafet görüntülerini ViT tabanlı modeller kullanarak sınıflandırmayı amaçlar. Çalışmada Vanilla ViT ve Swin Transformer modellerinden çıkarılan özellikler tek başına ve birleştirilmiş şekilde değerlendirilmiştir.
-
 ## Projenin Amacı
 
 Bu projede amaç, transformer tabanlı iki farklı görüntü modelinin Fashion-MNIST veri setindeki başarısını karşılaştırmak ve bu modellerden elde edilen özelliklerin birleştirilmesinin sonuca etkisini incelemektir.
@@ -106,7 +104,7 @@ pip install torch torchvision timm numpy scikit-learn
 Python dosyasını çalıştırmak için:
 
 ```bash
-python vit_fusion.py
+python Vit_Fusion_FashionMnist.py
 ```
 
 Kod çalıştırıldığında:
@@ -142,11 +140,8 @@ Fine-tuning deneyleri feature extraction kadar iyi sonuç vermemiştir. Bunun ne
 Örnek dosya yapısı:
 
 ```text
-project/
-│
-├── vit_fusion.py
-├── README.md
-└── rapor.pdf
+├── Vit_Fusion_FashionMnist.py
+└── README.md
 ```
 
 ## Kullanılan Teknolojiler
@@ -161,6 +156,3 @@ project/
 - Vanilla ViT
 - Swin Transformer
 
-## Not
-
-Bu proje, transformer tabanlı görüntü sınıflandırma modellerinin Fashion-MNIST veri seti üzerindeki başarısını ve özellik füzyonunun etkisini incelemek amacıyla hazırlanmıştır.
